@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+boto3
+supabase
+httpx
+requests
+pydantic
+pydantic-settings
+python-multipart
+PyJWT
+pwdlib[argon2]
+psutil
