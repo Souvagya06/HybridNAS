@@ -2,12 +2,16 @@ from backend.services.storage_service import get_drive_service
 from backend.database import supabase
 from fastapi import HTTPException
 from fastapi import FastAPI
+from backend.routes.auth_routes import router as auth_router
+from backend.routes.device_routes import router as device_router
 
 app = FastAPI(
     title="HybridNAS",
     description="Hybrid Cloud NAS with Automatic Storage Offloading",
     version="1.0.0"
 )
+app.include_router(auth_router)
+app.include_router(device_router)
 
 @app.get("/")
 def root():
