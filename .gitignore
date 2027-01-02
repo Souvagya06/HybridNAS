@@ -21,3 +21,8 @@ __pycache__/
 # Local storage
 downloads/
 storage/
+
+# Google Drive OAuth credentials
+secrets/
+credentials.json
+token.json
