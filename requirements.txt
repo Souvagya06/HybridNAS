@@ -14,3 +14,7 @@ psutil
 google-api-python-client
 google-auth-httplib2
 google-auth-oauthlib
+bcrypt
+PyJWT
+email-validator
+python-multipart

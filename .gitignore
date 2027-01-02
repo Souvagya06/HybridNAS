@@ -26,3 +26,9 @@ storage/
 secrets/
 credentials.json
 token.json
+
+# Device sync details
+.env
+secrets/
+venv/
+__pycache__/
